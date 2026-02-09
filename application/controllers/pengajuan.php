@@ -124,8 +124,8 @@ class Pengajuan extends MY_Controller
     }
     private function send_email_admin($pengajuan, $detail)
     {
-        $this->email->from('mantolasedo@gmail.com', 'Pengajuan APD');
-        $this->email->to('11edomantolas@gmail.com');
+        $this->email->from('', 'Pengajuan APD');
+        $this->email->to('');
         $this->email->subject('Pengajuan APD Baru');
 
         $message = '
